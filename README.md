@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e1a22&height=230&section=header&text=WH's%20Loft&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Backend%20%C2%B7%20Service%20Developer&descColor=4fd1bd&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="WH's Loft · Backend / Service Developer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e1a22&height=230&section=header&text=WH's%20Loft&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Backend%20%C2%B7%20AI%20Service%20Developer&descColor=4fd1bd&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="WH's Loft · Backend / AI Service Developer">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=0F9D8A&center=true&vCenter=true&width=700&height=40&lines=%EA%B9%80%EC%9A%B0%ED%98%81+%C2%B7+%EB%8D%B0%EC%9D%B4%ED%84%B0+%ED%9D%90%EB%A6%84%EC%9D%84+%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90;Data+%E2%86%92+API+%E2%86%92+Service;%EC%98%A4%EB%A5%98%EB%8A%94+%EB%A1%9C%EA%B7%B8%EC%99%80+%EC%9E%85%EB%A0%A5+%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%80%ED%84%B0+%EC%B6%94%EC%A0%81%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=0F9D8A&center=true&vCenter=true&width=700&height=40&lines=%EA%B9%80%EC%9A%B0%ED%98%81+%C2%B7+%EB%8D%B0%EC%9D%B4%ED%84%B0+%ED%9D%90%EB%A6%84%EC%9D%84+%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94+%EB%B0%B1%EC%97%94%EB%93%9C%C2%B7AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B0%9C%EB%B0%9C%EC%9E%90;Data+%E2%86%92+API+%E2%86%92+AI+Service;%EC%98%A4%EB%A5%98%EB%8A%94+%EB%A1%9C%EA%B7%B8%EC%99%80+%EC%9E%85%EB%A0%A5+%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%80%ED%84%B0+%EC%B6%94%EC%A0%81%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG">
 
 <br>
 
-입력 데이터부터 API, 사용자 기능까지 이어지는 흐름을 구현하고,<br>
+입력 데이터부터 API, AI 모델, 사용자 기능까지 이어지는 흐름을 구현하고,<br>
 오류가 생기면 <b>로그와 입력 데이터부터 추적</b>해 안정적인 결과를 만드는 개발자입니다.
 
-<a href="mailto:toto6343@gmail.com"><img src="https://img.shields.io/badge/Email-0e1a22?style=for-the-badge&logo=gmail&logoColor=4fd1bd" alt="Email"></a>
+<a href="mailto:yongbum0202@naver.com"><img src="https://img.shields.io/badge/Email-0e1a22?style=for-the-badge&logo=gmail&logoColor=4fd1bd" alt="Email"></a>
 <a href="https://github.com/toto6343"><img src="https://img.shields.io/badge/GitHub-0e1a22?style=for-the-badge&logo=github&logoColor=4fd1bd" alt="GitHub"></a>
 <img src="https://img.shields.io/badge/Incheon,_KR-0e1a22?style=for-the-badge&logo=googlemaps&logoColor=4fd1bd" alt="Incheon">
 
@@ -238,7 +238,7 @@ AICE Basic <sub>2026.08</sub>
 
 <div align="center">
 
-<b>toto6343@gmail.com</b> · <a href="https://github.com/toto6343">github.com/toto6343</a>
+<b>yongbum0202@naver.com</b> · <a href="https://github.com/toto6343">github.com/toto6343</a>
 
 </div>
 
