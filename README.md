@@ -1,24 +1,18 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e1a22&height=230&section=header&text=WH's Loft&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Backend%20%C2%B7%20Service%20Developer&descColor=4fd1bd&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="WH's Loft · Backend / Service Developer">
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e1a22&height=230&section=header&text=WH's%20Loft&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Backend%20%C2%B7%20Service%20Developer&descColor=4fd1bd&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="WH's Loft · Backend / Service Developer">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=0F9D8A&center=true&vCenter=true&width=700&height=40&lines=%EA%B9%80%EC%9A%B0%ED%98%81+%C2%B7+%EB%8D%B0%EC%9D%B4%ED%84%B0+%ED%9D%90%EB%A6%84%EC%9D%84+%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90;Data+%E2%86%92+API+%E2%86%92+Service;%EC%98%A4%EB%A5%98%EB%8A%94+%EB%A1%9C%EA%B7%B8%EC%99%80+%EC%9E%85%EB%A0%A5+%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%80%ED%84%B0+%EC%B6%94%EC%A0%81%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG">
-
 <br>
-
 입력 데이터부터 API, 사용자 기능까지 이어지는 흐름을 구현하고,<br>
 오류가 생기면 **로그와 입력 데이터부터 추적**해 안정적인 결과를 만드는 개발자입니다.
-
+ 
 <a href="mailto:yongbum0202@naver.com"><img src="https://img.shields.io/badge/Email-0e1a22?style=for-the-badge&logo=gmail&logoColor=4fd1bd" alt="Email"></a>
 <a href="https://github.com/toto6343"><img src="https://img.shields.io/badge/GitHub-0e1a22?style=for-the-badge&logo=github&logoColor=4fd1bd" alt="GitHub"></a>
 <img src="https://img.shields.io/badge/Incheon,_KR-0e1a22?style=for-the-badge&logo=googlemaps&logoColor=4fd1bd" alt="Incheon">
-
+ 
 </div>
-
 <br>
-
 ## At a glance
-
+ 
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
@@ -38,11 +32,9 @@ CRM 기반 개인화 추천 시스템<br>
 </td>
 </tr>
 </table>
-
 <br>
-
 ## Tech Stack
-
+ 
 <table>
 <tr>
 <td width="140"><b>Backend / API</b></td>
@@ -93,11 +85,9 @@ CRM 기반 개인화 추천 시스템<br>
 </td>
 </tr>
 </table>
-
 <br>
-
 ## Experience
-
+ 
 <table>
 <tr>
 <td width="130" valign="top"><sub>2026.10 – 2026.11</sub></td>
@@ -130,11 +120,9 @@ AI 학습 데이터 125,000건 수집·정제·라벨링, 정확도 95% 이상, 
 공공데이터 정제·분석, 오픈 API 응답 오류 점검</td>
 </tr>
 </table>
-
 <br>
-
 ## Projects
-
+ 
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -175,35 +163,26 @@ Claude API 챗봇으로 기억 기록·분석 결과를 탐색하는 기능 개�
 </td>
 </tr>
 </table>
-
 <details>
 <summary><b>Side Projects</b></summary>
 <br>
-
 | 프로젝트 | 설명 | 스택 |
 |---|---|---|
 | [sales-ai](https://github.com/toto6343/sales-ai) | 리드 발굴·맞춤 아웃리치·문의 답변을 돕는 영업 AI 워크스페이스. 멀티 LLM(OpenAI·Claude·Gemini), Notion 연동 | `Python` `CustomTkinter` |
 | [paper-summary-agent](https://github.com/toto6343/paper-summary-agent) | PDF 논문 요약과 내용 기반 질의응답. FAISS 벡터 검색, 대화 이력 유지 | `Python` `LangChain` `Streamlit` |
-
+ 
 </details>
-
 <br>
-
 ## GitHub
-
+ 
 <div align="center">
-
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=toto6343&show_icons=true&hide_border=false&border_color=1b2b35&bg_color=0e1a22&title_color=4fd1bd&icon_color=4fd1bd&text_color=cfd8dc&border_radius=10" alt="GitHub stats">
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toto6343&layout=compact&langs_count=6&hide_border=false&border_color=1b2b35&bg_color=0e1a22&title_color=4fd1bd&text_color=cfd8dc&border_radius=10" alt="Top languages">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=toto6343&bg_color=0e1a22&color=cfd8dc&line=4fd1bd&point=ffffff&area=true&area_color=4fd1bd&hide_border=true&radius=10" width="100%" alt="Contribution activity">
-
 </div>
-
 <br>
-
 ## Education
-
+ 
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -224,13 +203,10 @@ AICE Basic <sub>2026.08</sub>
 </td>
 </tr>
 </table>
-
 <br>
-
 <div align="center">
-
 **yongbum0202@naver.com** · [github.com/toto6343](https://github.com/toto6343)
-
+ 
 </div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0e1a22&height=110&section=footer" width="100%" alt="">
+ 
