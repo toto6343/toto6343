@@ -9,7 +9,7 @@
 입력 데이터부터 API, 사용자 기능까지 이어지는 흐름을 구현하고,<br>
 오류가 생기면 <b>로그와 입력 데이터부터 추적</b>해 안정적인 결과를 만드는 개발자입니다.
 
-<a href="mailto:yongbum0202@naver.com"><img src="https://img.shields.io/badge/Email-0e1a22?style=for-the-badge&logo=gmail&logoColor=4fd1bd" alt="Email"></a>
+<a href="mailto:toto6343@gmail.com"><img src="https://img.shields.io/badge/Email-0e1a22?style=for-the-badge&logo=gmail&logoColor=4fd1bd" alt="Email"></a>
 <a href="https://github.com/toto6343"><img src="https://img.shields.io/badge/GitHub-0e1a22?style=for-the-badge&logo=github&logoColor=4fd1bd" alt="GitHub"></a>
 <img src="https://img.shields.io/badge/Incheon,_KR-0e1a22?style=for-the-badge&logo=googlemaps&logoColor=4fd1bd" alt="Incheon">
 
@@ -238,7 +238,7 @@ AICE Basic <sub>2026.08</sub>
 
 <div align="center">
 
-<b>yongbum0202@naver.com</b> · <a href="https://github.com/toto6343">github.com/toto6343</a>
+<b>toto6343@gmail.com</b> · <a href="https://github.com/toto6343">github.com/toto6343</a>
 
 </div>
 
