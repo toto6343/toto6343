@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e1a22&height=230&section=header&text=Woohyuk%20Kim&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Backend%20%C2%B7%20Service%20Developer&descColor=4fd1bd&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Woohyuk Kim · Backend / Service Developer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e1a22&height=230&section=header&text=Woohyuk%20Kim&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Backend%20%C2%B7%20Service%20Developer&descColor=4fd1bd&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="WH's Loft · Backend / Service Developer">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=0F9D8A&center=true&vCenter=true&width=700&height=40&lines=%EA%B9%80%EC%9A%B0%ED%98%81+%C2%B7+%EB%8D%B0%EC%9D%B4%ED%84%B0+%ED%9D%90%EB%A6%84%EC%9D%84+%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90;Data+%E2%86%92+API+%E2%86%92+Service;%EC%98%A4%EB%A5%98%EB%8A%94+%EB%A1%9C%EA%B7%B8%EC%99%80+%EC%9E%85%EB%A0%A5+%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%80%ED%84%B0+%EC%B6%94%EC%A0%81%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG">
 
