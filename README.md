@@ -166,7 +166,7 @@ Node.js API 서버 + Python AI 추론 서버 구조
 <b>개선</b> 로그 분석과 유효성 검사로 날짜 형식 오류·업로드 문제를 해결해 일정 등록 시간 1분 30초 → 55초(약 39% 단축)
 </td>
 <td width="50%" valign="top">
-<h3>MaC</h3>
+<h3><a href="https://mac.ai.kr/">MaC</a></h3>
 <sub>기억 기반 AI 서비스 · 2026.09 – 2026.10</sub><br><br>
 기억 기록과 분석 결과를 대화형으로 탐색하는 AI 서비스.<br><br>
 <code>STT</code> <code>Claude API</code><br><br>
